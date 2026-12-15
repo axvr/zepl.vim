@@ -1,6 +1,6 @@
 # Zepl.vim
 
-*Simple and minimal REPL integration plugin for Vim and Neovim.*
+*Simple and minimal REPL integration plugin for Vim.*
 
 Zepl is a lightweight, simple and easy to use REPL integration package for Vim
 8.1+ and Neovim.  It provides a small set of key bindings and commands to start

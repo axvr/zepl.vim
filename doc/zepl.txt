@@ -1,4 +1,4 @@
-*zepl.txt*            Lightweight and easy REPL integration for Vim and Neovim.
+*zepl.txt*                   Simple and minimal REPL integration plugin for Vim.
 
 
                          Zepl.vim Manual — Alex Vear~
